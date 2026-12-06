@@ -1,0 +1,5 @@
+print("Vamos armazenar seus dados!")
+nome = input("Digite seu nome: ").capitalize()
+idade = int(input("Digite sua idade: "))
+cidade = input("Digite sua cidade: ").capitalize()
+print(f"Nome: {nome}\nIdade: {idade} anos\nCidade: {cidade}")
